@@ -1,0 +1,1 @@
+https://help.nextcloud.com/t/howto-add-a-new-trusted-domain/26
