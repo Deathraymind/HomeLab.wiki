@@ -8,8 +8,8 @@ In this documentation, we will create a separate network for PXE booting using p
 
 1. Download the pfSense image from [https://www.pfsense.org/download/](https://www.pfsense.org/download/).
 2. Click the prominent "**Download**" button, which will redirect you to the download page.
-
 3. Look for the "**amd.iso.gz**" file, click on it, and extract the ISO file from the .gz archive.
+![Uploaded Image](https://github.com/Deathraymind/HomeLab/blob/main/image7.png)
 
 ## Step 3: Upload pfSense ISO to ESXi
 
@@ -22,6 +22,7 @@ In this documentation, we will create a separate network for PXE booting using p
 1. In the ESXi web interface, go to **Create / Register VM**.
 2. Click **Next** and name the VM "**pfSense**."
 3. For the guest OS family, select **Other**, and for the guest OS version, choose **FreeBSD (64-bit)**. Click **Next**.
+![Uploaded Image](https://github.com/Deathraymind/HomeLab/blob/main/image8.png)
 4. Leave storage settings as default and click **Next**.
 5. Customize the VM settings as follows:
    - **CPU Cores:** 4
