@@ -1,6 +1,6 @@
 This is the configuration I have for my PFsense router on my network! This manages everything, proxy vpn dns dhcp and much more.
 
-#Building a pfSense Router/Firewall on ESXi
+# Building a pfSense Router/Firewall on ESXi
 Introduction
 In this documentation, we will create a separate network for PXE booting using pfSense on an ESXi hypervisor. This modular setup allows us to control when the network is active and prevents unintended desktop PXE booting. This is the main router in our network and we need to do alot of configuration. 
 
