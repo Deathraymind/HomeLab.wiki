@@ -30,6 +30,7 @@ In this documentation, we will create a separate network for PXE booting using p
    - **Hard Disk Storage:** 45GB
 6. Scroll down to the network adapter section. Ensure the first adapter is set to "**port0**."
 7. Click **Add Network Adapter** at the top, and you should see two network adapters. The top one should be set to "**port0**," and the second adapter should be set to "**port1**."
+![Uploaded Image](https://github.com/Deathraymind/HomeLab/blob/main/image1.png)
 8. Scroll down to **CD/DVD Drive 1**, select the dropdown, choose **Datastore ISO file**, and select your newly uploaded pfSense ISO.
 9. Click **Next** and power on the VM.
 
