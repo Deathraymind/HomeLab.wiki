@@ -76,3 +76,37 @@ In this documentation, we will create a separate network for PXE booting using p
 By following these steps, you have configured pfSense for your PXE server on a separate subnet. Remember that you can only access the pfSense web interface when connected to the PXE switch, as it operates on a different subnet.
 
 
+# Customizing pfSense with a GitHub Theme
+
+## Finding and Applying a New Theme
+
+### Step 1: Find a Theme for pfSense on GitHub
+- **Description**: Locate a pfSense theme that you prefer on GitHub.
+- **Example**: "Blunify Dark" theme available at [Blunify Dark Theme](https://github.com/everything-tech-related/pfSense-Firewall-themes/blob/master/pfSense-theme-blunify-dark.css).
+
+### Step 2: Download the Theme File
+- **Action**: Download the `.css` file for the theme onto your local computer.
+- **File Name**: `pfSense-theme-blunify-dark.css`.
+
+### Step 3: Use SCP to Transfer the File
+- **Purpose**: SCP (Secure Copy Protocol) is used for secure file transfer between a local host and a remote host.
+- **Command**:
+    ```ruby
+    scp pfSense-theme-blunify-dark.css admin@172.16.0.1:/usr/local/www/css/
+    ```
+
+#### Command Breakdown
+- `scp`: Command to initiate the secure copy.
+- `pfSense-theme-blunify-dark.css`: Local path to the downloaded theme file.
+- `admin@172.16.0.1`: Replace `admin` with your pfSense username and `172.16.0.1` with the IP address of your pfSense router.
+- `/usr/local/www/css/`: Destination directory on the pfSense router for the theme file.
+
+### Step 4: Enable SSH on pfSense
+- **Requirement**: Enable SSH if it's not already active on your pfSense router.
+- **Method**: Access your pfSense console and select option 14 to enable SSH.
+
+### Step 5: Apply the Theme
+- **Next Steps**: After transferring the file, configure pfSense to use the new theme, which may involve editing configuration files or settings within the pfSense web interface.
+
+
+
