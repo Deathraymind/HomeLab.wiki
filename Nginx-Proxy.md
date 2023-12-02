@@ -1,4 +1,4 @@
-# Nginx Proxy Manager Quick Setup Guide
+
 
 ## 1. Docker Compose Configuration
 ### Purpose
