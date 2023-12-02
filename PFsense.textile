@@ -74,3 +74,5 @@ In this documentation, we will create a separate network for PXE booting using p
 4. Choose to keep HTTPS by selecting "**no**."
 
 By following these steps, you have configured pfSense for your PXE server on a separate subnet. Remember that you can only access the pfSense web interface when connected to the PXE switch, as it operates on a different subnet.
+
+
