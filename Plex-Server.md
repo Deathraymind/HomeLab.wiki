@@ -52,4 +52,96 @@ http://YOUR_SERVER_IP:32400/web
 ```
 
 This address will redirect you to the Plex website for further configuration.
-```
+
+
+
+
+
+# File Browser Docker Setup Guide
+
+File Browser provides a convenient way to manage files and directories through a web interface. This guide covers setting up File Browser in a Docker container on a Linux-based system.
+
+## Prerequisites
+
+- Docker installed on your system.
+- Basic knowledge of terminal commands.
+
+## Installation Steps
+
+1. **Create Required Directory and Files**
+
+   Set up the directory and necessary files for File Browser:
+
+   ```bash
+   mkdir -p /home/filebrowser
+   touch /home/filebrowser/filebrowser.db
+   touch /home/filebrowser/.filebrowser.json
+   ```
+
+   These commands create a directory for File Browser and two files: one for the database and another for the configuration.
+
+2. **Edit the Configuration File**
+
+   Open the configuration file with a text editor (e.g., nano):
+
+   ```bash
+   sudo nano /home/filebrowser/.filebrowser.json
+   ```
+
+   Insert the following JSON configuration:
+
+   ```json
+   {
+     "port": 80,
+     "noAuth": false,
+     "baseURL": "",
+     "address": "",
+     "log": "stdout",
+     "database": "/database.db",
+     "root": "/srv"
+   }
+   ```
+
+   Save the file and exit the editor.
+
+3. **Set File Permissions**
+
+   Adjust permissions for the database file to ensure File Browser can access it:
+
+   ```bash
+   chmod 666 /home/filebrowser/filebrowser.db
+   ```
+
+4. **Run File Browser in Docker**
+
+   Start the File Browser container in detached mode:
+
+   ```bash
+   sudo docker run -d \
+       -v /home/filebrowser:/srv \
+       -v /home/filebrowser/filebrowser.db:/database.db \
+       -u $(id -u):$(id -g) \
+       -p 8080:80 \
+       --restart unless-stopped \
+       filebrowser/filebrowser
+   ```
+
+   This command will start File Browser in the background and map it to port 8080 on your host machine.
+
+## Accessing File Browser
+
+After running the Docker command, File Browser will be accessible through your web browser:
+
+- URL: `http://localhost:8080`
+- Default Username: `admin`
+- Default Password: `admin`
+
+Remember to change the default username and password for security reasons.
+
+## Management Commands
+
+- **View Logs**: `docker logs [container-id]`
+- **Stop Container**: `docker stop [container-id]`
+- **Start Container**: `docker start [container-id]`
+
+Find your container ID using `docker ps`.
