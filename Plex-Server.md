@@ -125,7 +125,11 @@ File Browser provides a convenient way to manage files and directories through a
        --restart unless-stopped \
        filebrowser/filebrowser
    ```
+## Setting file perms CAREFULL
 
+```bash
+sudo chmod -R 777 /home/filebrowser
+```
    This command will start File Browser in the background and map it to port 8080 on your host machine.
 
 ## Accessing File Browser
