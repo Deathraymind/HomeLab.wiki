@@ -28,6 +28,9 @@ To configure your network to allow traffic to your Nginx instance.
 ### Step
 - Access your pfSense router by navigating to `172.16.0.1` in a web browser.
 
+Email:    admin@example.com
+Password: changeme
+
 ## Configure NAT in pfSense
 ### Purpose
 To set up Network Address Translation (NAT) for secure connections.
