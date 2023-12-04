@@ -10,6 +10,12 @@ To set up Nginx Proxy Manager using Docker Compose.
 
 ### Steps
 - Create a `docker-compose.yml` file in the desired directory (e.g., `/home/#YourUsername#/dockerdata/NGINXProxyManager/`). Replace `#YourUsername#` with your actual username.
+
+```bash
+mkdir -p /home/$(whoami)/dockerdata/NGINXProxyManager/letsencrypt
+mkdir -p /home/$(whoami)/dockerdata/NGINXProxyManager/data
+```
+##docker compose file
 ```bash
 nano docker-compose.yml
 ```
