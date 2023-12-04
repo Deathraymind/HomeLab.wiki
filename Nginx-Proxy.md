@@ -4,18 +4,21 @@ Absolutely, I'll revise the documentation for you, ensuring that personal detail
 
 # Nginx Proxy Manager Setup Documentation
 
-## 1. Docker Compose Configuration
+
 ### Purpose
 To set up Nginx Proxy Manager using Docker Compose.
 
 ### Steps
-- Create a `docker-compose.yml` file in the desired directory (e.g., `/home/#YourUsername#/dockerdata/NGINXProxyManager/`). Replace `#YourUsername#` with your actual username.
+### Make the Docker Bind Directories 
 
 ```bash
 mkdir -p /home/$(whoami)/dockerdata/NGINXProxyManager/letsencrypt
 mkdir -p /home/$(whoami)/dockerdata/NGINXProxyManager/data
 ```
-##docker compose file
+## 1. Docker Compose File
+
+- Create a `docker-compose.yml` file in the desired directory (e.g., `/home/#YourUsername#/dockerdata/NGINXProxyManager/`). Replace `#YourUsername#` with your actual username.
+
 ```bash
 nano docker-compose.yml
 ```
