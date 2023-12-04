@@ -28,8 +28,6 @@ To configure your network to allow traffic to your Nginx instance.
 ### Step
 - Access your pfSense router by navigating to `172.16.0.1` in a web browser.
 
-Email:    admin@example.com
-Password: changeme
 
 ## Configure NAT in pfSense
 ### Purpose
@@ -53,6 +51,9 @@ To configure Nginx Proxy Manager.
 
 ### Step
 - Visit `http://172.16.16.10:81` and log in with the provided credentials.
+
+Email:    admin@example.com
+Password: changeme
 
 ## Creating SSL Certificates
 ### Purpose
