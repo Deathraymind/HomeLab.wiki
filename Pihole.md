@@ -1,6 +1,8 @@
-Creating documentation for setting up Pi-hole on a fresh install of Ubuntu and configuring DNS settings in pfSense involves several steps. Below is a step-by-step guide to help you document this process:
+
 
 # Setting Up Pi-hole on Ubuntu
+
+It is recommended to have a dedicated device to this sinkhole as we are going to be messing with the DNS name servers of the host device, which could conflict with other services. 
 
 ## Check Port 53 Usage
 
