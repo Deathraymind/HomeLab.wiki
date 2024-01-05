@@ -91,6 +91,8 @@ This documentation provides step-by-step instructions for installing and configu
    sudo systemctl enable docker
    sudo systemctl start docker
    sudo apt install docker-compose
+   sudo apt install apparmor
+   sudo systemctl enable apprmor
    ```
 
 ---
