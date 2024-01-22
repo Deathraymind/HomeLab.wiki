@@ -2,19 +2,6 @@ Sure, I'll modify the documentation to use OMV instead of OMVV (assuming OMVV wa
 
 # OpenMediaVault Installation and Configuration Documentation
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Installing OpenMediaVault](#installing-openmediavault)
-3. [Configuring Disks](#configuring-disks)
-4. [Creating a RAID 5](#creating-a-raid-5)
-5. [Creating a Filesystem](#creating-a-filesystem)
-6. [Setting Static IP in pfSense](#setting-static-ip-in-pfsense)
-7. [Installing Docker and Docker Compose](#installing-docker-and-docker-compose)
-8. [Configuring Lancache](#configuring-lancache)
-9. [Launching Lancache](#launching-lancache)
-10. [Integrating with Network DNS](#integrating-with-network-dns)
-11. [Testing the Configuration](#testing-the-configuration)
-12. [Conclusion](#conclusion)
 
 ---
 
